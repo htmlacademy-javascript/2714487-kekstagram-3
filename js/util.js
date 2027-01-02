@@ -19,11 +19,16 @@ const createIdGenerator = () => {
   };
 };
 
+const toggleClass = (element, className) => {
+  element.classList.toggle(className);
+};
+
 export {
   getRandomArrayElement,
   getRandomInteger,
   createIdGenerator,
   isEscapeKey,
+  toggleClass,
 };
 
 
